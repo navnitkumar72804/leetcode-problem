@@ -1,5 +1,5 @@
 # Write your MySQL query statement below
-SELECT Employee_id,department_id
+SELECT distinct Employee_id,department_id
 FROM Employee
 WHERE Employee_id IN(
     SELECT employee_id
