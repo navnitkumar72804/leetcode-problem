@@ -1,6 +1,3 @@
-
-import java.util.HashMap;
-
 class Solution {
     public int majorityElement(int[] nums) {
 
