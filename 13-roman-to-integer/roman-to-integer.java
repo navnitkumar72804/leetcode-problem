@@ -1,6 +1,7 @@
 class Solution {
     public int romanToInt(String s) {
-        HashMap<Character,Integer> hm=new HashMap<Character,Integer>();
+       HashMap<Character,Integer> hm=new HashMap<>();
+        
         hm.put('I',1);
          hm.put('V',5);
          hm.put('X',10);
@@ -9,15 +10,77 @@ class Solution {
          hm.put('D',500);
          hm.put('M',1000);
 
-        int resu=hm.get(s.charAt(s.length()-1));
+        int result=hm.get(s.charAt(s.length()-1));
 
         for(int i=s.length()-2;i>=0;i--){
-            if(hm.get(s.charAt(i))<hm.get(s.charAt(i+1))){ 
-                resu=resu-hm.get(s.charAt(i));
-            }else{
-                resu=resu+hm.get(s.charAt(i));
-            }
+            if(hm.get(s.charAt(i))<hm.get(s.charAt(i+1))){
+                result=result-hm.get(s.charAt(i));
+            }else result=result+hm.get(s.charAt(i));
         }
-        return resu;
+        return result;
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
