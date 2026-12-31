@@ -9,15 +9,15 @@ class Solution {
 
             int mid = low + (high - low) / 2;
 
-            // Target found
+           
             if (nums[mid] == target) {
                 return mid;
             }
 
-            // Left half is sorted
+           
             if (nums[low] <= nums[mid]) {
 
-                // Target lies in left half
+                
                 if (target >= nums[low] && target < nums[mid]) {
                     high = mid - 1;
                 }
@@ -26,10 +26,10 @@ class Solution {
                 }
             }
 
-            // Right half is sorted
+            
             else {
 
-                // Target lies in right half
+               
                 if (target > nums[mid] && target <= nums[high]) {
                     low = mid + 1;
                 }
